@@ -1,0 +1,13 @@
+# Python virtual environment
+venv/
+handgesture_venv/
+
+# Cached files
+__pycache__/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# IDE files (contoh untuk VS Code)
+.vscode/
